@@ -53,7 +53,7 @@ export function ProductCard({ product, category, settings, className, testIdPref
         to={href}
         tabIndex={-1}
         aria-hidden="true"
-        className="relative block aspect-square overflow-hidden sm:aspect-[4/3]"
+        className="relative -m-px block aspect-square overflow-hidden sm:aspect-[4/3]"
         data-testid={`${testIdPrefix}-image-link-${product.id}`}
       >
         <ProductMedia product={product} category={category} />
