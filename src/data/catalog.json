@@ -278,7 +278,9 @@
       "category_id": "cat-hogar-inteligente",
       "price": 74800,
       "previous_price": null,
-      "images": [],
+      "images": [
+        "/images/productos/tomacorriente.webp"
+      ],
       "availability": "on_request",
       "published": true,
       "promo_label": "",
@@ -940,7 +942,9 @@
       "category_id": "cat-hogar-inteligente",
       "price": 56400,
       "previous_price": null,
-      "images": [],
+      "images": [
+        "/images/productos/tecla-smart.webp"
+      ],
       "availability": "on_request",
       "published": true,
       "promo_label": "",
@@ -1196,7 +1200,9 @@
       "category_id": "cat-hogar-inteligente",
       "price": 27600,
       "previous_price": null,
-      "images": [],
+      "images": [
+        "/images/productos/foco-smart.webp"
+      ],
       "availability": "on_request",
       "published": true,
       "promo_label": "",
@@ -1298,7 +1304,9 @@
       "category_id": "cat-hogar-inteligente",
       "price": 33400,
       "previous_price": null,
-      "images": [],
+      "images": [
+        "/images/productos/foco-smart.webp"
+      ],
       "availability": "on_request",
       "published": true,
       "promo_label": "",
@@ -1506,7 +1514,9 @@
       "category_id": "cat-decoracion",
       "price": 33400,
       "previous_price": null,
-      "images": [],
+      "images": [
+        "/images/productos/tira-led.webp"
+      ],
       "availability": "on_request",
       "published": true,
       "promo_label": "",
