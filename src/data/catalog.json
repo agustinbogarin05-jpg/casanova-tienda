@@ -1302,7 +1302,7 @@
       "short_description": "Dale color a tus espacios y manejá la luz desde el celular.",
       "description": "Cambiá el ambiente de una habitación con diferentes colores y opciones de iluminación. Controlá el foco desde el celular y adaptá la luz a cada momento.",
       "category_id": "cat-hogar-inteligente",
-      "price": 33400,
+      "price": 25000,
       "previous_price": null,
       "images": [
         "/images/productos/foco-smart.webp"
@@ -2311,9 +2311,11 @@
       "short_description": "Dale color a tus espacios y manejá la luz desde el celular.",
       "description": "Cambiá el ambiente de una habitación con diferentes colores y opciones de iluminación. Controlá el foco desde el celular y adaptá la luz a cada momento.",
       "category_id": "cat-iluminacion",
-      "price": 33400,
+      "price": 25000,
       "previous_price": null,
-      "images": [],
+      "images": [
+        "/images/productos/foco-smart.webp"
+      ],
       "availability": "on_request",
       "published": true,
       "promo_label": "",
