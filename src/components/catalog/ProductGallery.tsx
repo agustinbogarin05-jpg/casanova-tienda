@@ -98,7 +98,7 @@ export function ProductGallery({ product, category }: { product: Product; catego
                 i === current ? "border-teal" : "border-transparent opacity-75 hover:opacity-100",
               )}
             >
-              <img src={src} alt="" loading="lazy" draggable={false} className="h-full w-full object-contain p-1.5" />
+              <img src={src} alt="" loading="lazy" draggable={false} className="h-full w-full object-cover p-0" />
             </button>
           ))}
         </div>
