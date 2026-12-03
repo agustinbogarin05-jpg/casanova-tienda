@@ -1,0 +1,23 @@
+CASANOVA — imágenes nuevas para public/images/productos
+
+Los archivos están optimizados en WebP y conservan el encuadre original.
+Antes de vincularlas al catálogo, revisar las equivalencias marcadas como confirmar.
+
+barra-led-metalica-40cm.webp  →  Barra LED metálica con sensor — 40 cm
+cerradura-biometrica-wifi.webp  →  Cerradura biométrica inteligente Wi-Fi
+dispenser-de-agua.webp  →  No encontré un producto equivalente en el catálogo actual
+espejo-con-luz.webp  →  No encontré un producto equivalente en el catálogo actual
+lampara-led-emergencia-10w.webp  →  Lámpara LED de emergencia — 10 W
+foco-smart.webp  →  Foco inteligente RGB — falta confirmar si corresponde a 10 W o 15 W
+interruptor-oculto.webp  →  Interruptor inteligente Wi-Fi / módulo oculto — revisar equivalencia
+interruptor-tactil-oculto.webp  →  Interruptor táctil oculto
+luz-emergencia-60-led.webp  →  Luz de emergencia LED — 60 LED
+reflector-solar-grande.webp  →  Reflector solar LED grande con sensor
+sensor-de-movimiento.webp  →  Sensor de movimiento inteligente
+sensor-de-temperatura.webp  →  Control universal Wi-Fi con sensor de temperatura y humedad
+tecla-inalambrica.webp  →  Teclas inalámbricas 1, 2 y 3 canales — una misma imagen para variantes
+tecla-smart.webp  →  Interruptor inteligente Wi-Fi / tecla smart — revisar equivalencia
+tira-led-5m.webp  →  Tira LED RGB — 5 m
+tira-led.webp  →  Tira neón LED RGB — 5 m (confirmar)
+tomacorriente.webp  →  Toma doble inteligente o enchufe inteligente — confirmar
+velador-led-recargable.webp  →  Velador LED recargable
