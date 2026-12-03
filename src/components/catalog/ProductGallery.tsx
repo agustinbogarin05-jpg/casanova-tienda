@@ -50,7 +50,7 @@ export function ProductGallery({ product, category }: { product: Product; catego
         if (e.key === "ArrowLeft") go(-1);
       }}
     >
-      <div className="group relative aspect-[4/3] overflow-hidden rounded-3xl border border-beige bg-beige">
+      <div className="group relative aspect-[4/3] overflow-hidden rounded-3xl bg-beige">
         {viewer(false)}
         <ProductBadges product={product} className="absolute left-4 top-4" />
         {total > 0 && (
@@ -94,8 +94,8 @@ export function ProductGallery({ product, category }: { product: Product; catego
               onClick={() => setActive(i)}
               data-testid={`gallery-thumb-${i}`}
               className={cn(
-                "relative aspect-square overflow-hidden rounded-xl border-2 bg-beige transition-[border-color,opacity] duration-200",
-                i === current ? "border-teal" : "border-transparent opacity-75 hover:opacity-100",
+                "relative aspect-square overflow-hidden rounded-xl bg-beige transition-[opacity,box-shadow] duration-200",
+                i === current ? "ring-2 ring-teal" : "opacity-75 hover:opacity-100",
               )}
             >
               <img src={src} alt="" loading="lazy" draggable={false} className="h-full w-full object-cover p-0" />
