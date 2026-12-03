@@ -102,11 +102,7 @@
       "category_id": "cat-gadgets",
       "price": null,
       "previous_price": null,
-      "images": [
-        "/images/productos/minipimer-800w-1.webp",
-        "/images/productos/minipimer-800w-2.webp",
-        "/images/productos/minipimer-800w-3.webp"
-      ],
+      "images": [],
       "availability": "on_request",
       "published": true,
       "promo_label": "",
@@ -282,11 +278,7 @@
       "category_id": "cat-hogar-inteligente",
       "price": null,
       "previous_price": null,
-      "images": [
-        "/images/productos/toma-doble-inteligente-1.webp",
-        "/images/productos/toma-doble-inteligente-2.webp",
-        "/images/productos/toma-doble-inteligente-3.webp"
-      ],
+      "images": [],
       "availability": "on_request",
       "published": true,
       "promo_label": "",
@@ -364,9 +356,7 @@
       "category_id": "cat-hogar-inteligente",
       "price": null,
       "previous_price": null,
-      "images": [
-        "/images/productos/interruptor-inteligente-wifi.webp"
-      ],
+      "images": [],
       "availability": "on_request",
       "published": true,
       "promo_label": "",
@@ -432,9 +422,7 @@
       "category_id": "cat-hogar-inteligente",
       "price": null,
       "previous_price": null,
-      "images": [
-        "/images/productos/tecla-inalambrica-1-canal.webp"
-      ],
+      "images": [],
       "availability": "on_request",
       "published": true,
       "promo_label": "",
@@ -504,9 +492,7 @@
       "category_id": "cat-hogar-inteligente",
       "price": null,
       "previous_price": null,
-      "images": [
-        "/images/productos/tecla-inalambrica-2-canales.webp"
-      ],
+      "images": [],
       "availability": "on_request",
       "published": true,
       "promo_label": "",
@@ -576,9 +562,7 @@
       "category_id": "cat-hogar-inteligente",
       "price": null,
       "previous_price": null,
-      "images": [
-        "/images/productos/tecla-inalambrica-3-canales.webp"
-      ],
+      "images": [],
       "availability": "on_request",
       "published": true,
       "promo_label": "",
@@ -648,9 +632,7 @@
       "category_id": "cat-hogar-inteligente",
       "price": null,
       "previous_price": null,
-      "images": [
-        "/images/productos/sensor-de-movimiento-inteligente.webp"
-      ],
+      "images": [],
       "availability": "on_request",
       "published": true,
       "promo_label": "",
@@ -736,9 +718,7 @@
       "category_id": "cat-hogar-inteligente",
       "price": null,
       "previous_price": null,
-      "images": [
-        "/images/productos/interruptor-tactil-oculto.webp"
-      ],
+      "images": [],
       "availability": "on_request",
       "published": true,
       "promo_label": "",
@@ -796,9 +776,7 @@
       "category_id": "cat-hogar-inteligente",
       "price": null,
       "previous_price": null,
-      "images": [
-        "/images/productos/control-universal-wifi-temperatura-humedad.webp"
-      ],
+      "images": [],
       "availability": "on_request",
       "published": true,
       "promo_label": "",
@@ -950,9 +928,7 @@
       "category_id": "cat-hogar-inteligente",
       "price": null,
       "previous_price": null,
-      "images": [
-        "/images/productos/interruptor-inteligente-2-puntos.webp"
-      ],
+      "images": [],
       "availability": "on_request",
       "published": true,
       "promo_label": "",
@@ -1116,11 +1092,7 @@
       "category_id": "cat-seguridad",
       "price": null,
       "previous_price": null,
-      "images": [
-        "/images/productos/cerradura-biometrica-inteligente-wifi-1.webp",
-        "/images/productos/cerradura-biometrica-inteligente-wifi-2.webp",
-        "/images/productos/cerradura-biometrica-inteligente-wifi-3.webp"
-      ],
+      "images": [],
       "availability": "on_request",
       "published": true,
       "promo_label": "",
@@ -1210,10 +1182,7 @@
       "category_id": "cat-hogar-inteligente",
       "price": null,
       "previous_price": null,
-      "images": [
-        "/images/productos/foco-inteligente-rgb-15w-1.webp",
-        "/images/productos/foco-inteligente-rgb-15w-2.webp"
-      ],
+      "images": [],
       "availability": "on_request",
       "published": true,
       "promo_label": "",
@@ -1401,11 +1370,7 @@
       "category_id": "cat-iluminacion",
       "price": null,
       "previous_price": null,
-      "images": [
-        "/images/productos/barra-led-con-sensor-50cm-1.webp",
-        "/images/productos/barra-led-con-sensor-50cm-2.webp",
-        "/images/productos/barra-led-con-sensor-50cm-3.webp"
-      ],
+      "images": [],
       "availability": "on_request",
       "published": true,
       "promo_label": "",
@@ -1467,10 +1432,7 @@
       "category_id": "cat-iluminacion",
       "price": null,
       "previous_price": null,
-      "images": [
-        "/images/productos/tira-led-rgb-5m-1.webp",
-        "/images/productos/tira-led-rgb-5m-2.webp"
-      ],
+      "images": [],
       "availability": "on_request",
       "published": true,
       "promo_label": "",
@@ -1528,10 +1490,7 @@
       "category_id": "cat-decoracion",
       "price": null,
       "previous_price": null,
-      "images": [
-        "/images/productos/tira-neon-led-rgb-5m-1.webp",
-        "/images/productos/tira-neon-led-rgb-5m-2.webp"
-      ],
+      "images": [],
       "availability": "on_request",
       "published": true,
       "promo_label": "",
@@ -1593,10 +1552,7 @@
       "category_id": "cat-iluminacion",
       "price": null,
       "previous_price": null,
-      "images": [
-        "/images/productos/barra-led-metalica-sensor-40cm-1.webp",
-        "/images/productos/barra-led-metalica-sensor-40cm-2.webp"
-      ],
+      "images": [],
       "availability": "on_request",
       "published": true,
       "promo_label": "",
@@ -1658,11 +1614,7 @@
       "category_id": "cat-iluminacion",
       "price": null,
       "previous_price": null,
-      "images": [
-        "/images/productos/barra-led-metalica-sensor-60cm-1.webp",
-        "/images/productos/barra-led-metalica-sensor-60cm-2.webp",
-        "/images/productos/barra-led-metalica-sensor-60cm-3.webp"
-      ],
+      "images": [],
       "availability": "on_request",
       "published": true,
       "promo_label": "",
@@ -1724,9 +1676,7 @@
       "category_id": "cat-iluminacion",
       "price": null,
       "previous_price": null,
-      "images": [
-        "/images/productos/luz-de-emergencia-led-60-led.webp"
-      ],
+      "images": [],
       "availability": "on_request",
       "published": true,
       "promo_label": "",
@@ -1800,11 +1750,7 @@
       "category_id": "cat-iluminacion",
       "price": null,
       "previous_price": null,
-      "images": [
-        "/images/productos/reflector-solar-led-con-sensor-1.webp",
-        "/images/productos/reflector-solar-led-con-sensor-2.webp",
-        "/images/productos/reflector-solar-led-con-sensor-3.webp"
-      ],
+      "images": [],
       "availability": "on_request",
       "published": true,
       "promo_label": "",
@@ -1870,10 +1816,7 @@
       "category_id": "cat-iluminacion",
       "price": null,
       "previous_price": null,
-      "images": [
-        "/images/productos/reflector-solar-led-grande-con-sensor-1.webp",
-        "/images/productos/reflector-solar-led-grande-con-sensor-2.webp"
-      ],
+      "images": [],
       "availability": "on_request",
       "published": true,
       "promo_label": "",
@@ -1939,10 +1882,7 @@
       "category_id": "cat-decoracion",
       "price": null,
       "previous_price": null,
-      "images": [
-        "/images/productos/velador-led-recargable-1.webp",
-        "/images/productos/velador-led-recargable-2.webp"
-      ],
+      "images": [],
       "availability": "on_request",
       "published": true,
       "promo_label": "",
@@ -2020,11 +1960,7 @@
       "category_id": "cat-iluminacion",
       "price": null,
       "previous_price": null,
-      "images": [
-        "/images/productos/lampara-led-bulbo-10w-1.webp",
-        "/images/productos/lampara-led-bulbo-10w-2.webp",
-        "/images/productos/lampara-led-bulbo-10w-3.webp"
-      ],
+      "images": [],
       "availability": "on_request",
       "published": true,
       "promo_label": "",
@@ -2078,11 +2014,7 @@
       "category_id": "cat-iluminacion",
       "price": null,
       "previous_price": null,
-      "images": [
-        "/images/productos/lampara-led-emergencia-10w-1.webp",
-        "/images/productos/lampara-led-emergencia-10w-2.webp",
-        "/images/productos/lampara-led-emergencia-10w-3.webp"
-      ],
+      "images": [],
       "availability": "on_request",
       "published": true,
       "promo_label": "",
@@ -2148,10 +2080,7 @@
       "category_id": "cat-iluminacion",
       "price": null,
       "previous_price": null,
-      "images": [
-        "/images/productos/proyector-led-exterior-30w-1.webp",
-        "/images/productos/proyector-led-exterior-30w-2.webp"
-      ],
+      "images": [],
       "availability": "on_request",
       "published": true,
       "promo_label": "",
@@ -2213,10 +2142,7 @@
       "category_id": "cat-decoracion",
       "price": null,
       "previous_price": null,
-      "images": [
-        "/images/productos/humidificador-1.webp",
-        "/images/productos/humidificador-2.webp"
-      ],
+      "images": [],
       "availability": "on_request",
       "published": true,
       "promo_label": "",
@@ -2479,7 +2405,7 @@
     "installments_count": 3,
     "installments_conditions": "Sin interés con tarjetas de crédito seleccionadas. Sujeto a las condiciones comerciales vigentes.",
     "cash_discount_enabled": true,
-    "cash_discount_percent": 15.0,
+    "cash_discount_percent": 15,
     "cash_discount_conditions": "Abonando en efectivo. Consultá la vigencia de la promoción.",
     "whatsapp_promo_enabled": true,
     "carousel_autoplay": true,
