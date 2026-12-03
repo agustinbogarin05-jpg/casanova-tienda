@@ -729,6 +729,7 @@
       "price": 27500,
       "previous_price": null,
       "images": [
+        "/images/productos/interruptor-oculto.webp",
         "/images/productos/interruptor-tactil-oculto.webp"
       ],
       "availability": "on_request",
@@ -1302,7 +1303,7 @@
       "short_description": "Dale color a tus espacios y manejá la luz desde el celular.",
       "description": "Cambiá el ambiente de una habitación con diferentes colores y opciones de iluminación. Controlá el foco desde el celular y adaptá la luz a cada momento.",
       "category_id": "cat-hogar-inteligente",
-      "price": 25000,
+      "price": 29412,
       "previous_price": null,
       "images": [
         "/images/productos/foco-smart.webp"
@@ -2311,7 +2312,7 @@
       "short_description": "Dale color a tus espacios y manejá la luz desde el celular.",
       "description": "Cambiá el ambiente de una habitación con diferentes colores y opciones de iluminación. Controlá el foco desde el celular y adaptá la luz a cada momento.",
       "category_id": "cat-iluminacion",
-      "price": 25000,
+      "price": 29412,
       "previous_price": null,
       "images": [
         "/images/productos/foco-smart.webp"
