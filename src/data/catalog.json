@@ -422,7 +422,9 @@
       "category_id": "cat-hogar-inteligente",
       "price": 23000,
       "previous_price": null,
-      "images": [],
+      "images": [
+        "/images/productos/tecla-inalambrica.webp"
+      ],
       "availability": "on_request",
       "published": true,
       "promo_label": "",
@@ -492,7 +494,9 @@
       "category_id": "cat-hogar-inteligente",
       "price": 25300,
       "previous_price": null,
-      "images": [],
+      "images": [
+        "/images/productos/tecla-inalambrica.webp"
+      ],
       "availability": "on_request",
       "published": true,
       "promo_label": "",
@@ -562,7 +566,9 @@
       "category_id": "cat-hogar-inteligente",
       "price": 27600,
       "previous_price": null,
-      "images": [],
+      "images": [
+        "/images/productos/tecla-inalambrica.webp"
+      ],
       "availability": "on_request",
       "published": true,
       "promo_label": "",
@@ -632,7 +638,9 @@
       "category_id": "cat-hogar-inteligente",
       "price": 45900,
       "previous_price": null,
-      "images": [],
+      "images": [
+        "/images/productos/sensor-de-movimiento.webp"
+      ],
       "availability": "on_request",
       "published": true,
       "promo_label": "",
@@ -718,7 +726,9 @@
       "category_id": "cat-hogar-inteligente",
       "price": 27500,
       "previous_price": null,
-      "images": [],
+      "images": [
+        "/images/productos/interruptor-tactil-oculto.webp"
+      ],
       "availability": "on_request",
       "published": true,
       "promo_label": "",
@@ -776,7 +786,9 @@
       "category_id": "cat-hogar-inteligente",
       "price": 55100,
       "previous_price": null,
-      "images": [],
+      "images": [
+        "/images/productos/sensor-de-temperatura.webp"
+      ],
       "availability": "on_request",
       "published": true,
       "promo_label": "",
@@ -1092,7 +1104,9 @@
       "category_id": "cat-seguridad",
       "price": 247300,
       "previous_price": null,
-      "images": [],
+      "images": [
+        "/images/productos/cerradura-biometrica-wifi.webp"
+      ],
       "availability": "on_request",
       "published": true,
       "promo_label": "",
@@ -1432,7 +1446,9 @@
       "category_id": "cat-iluminacion",
       "price": 17300,
       "previous_price": null,
-      "images": [],
+      "images": [
+        "/images/productos/tira-led-5m.webp"
+      ],
       "availability": "on_request",
       "published": true,
       "promo_label": "",
@@ -1552,7 +1568,9 @@
       "category_id": "cat-iluminacion",
       "price": 33400,
       "previous_price": null,
-      "images": [],
+      "images": [
+        "/images/productos/barra-led-metalica-40cm.webp"
+      ],
       "availability": "on_request",
       "published": true,
       "promo_label": "",
@@ -1676,7 +1694,9 @@
       "category_id": "cat-iluminacion",
       "price": 23000,
       "previous_price": null,
-      "images": [],
+      "images": [
+        "/images/productos/luz-emergencia-60-led.webp"
+      ],
       "availability": "on_request",
       "published": true,
       "promo_label": "",
@@ -1816,7 +1836,9 @@
       "category_id": "cat-iluminacion",
       "price": 33400,
       "previous_price": null,
-      "images": [],
+      "images": [
+        "/images/productos/reflector-solar-grande.webp"
+      ],
       "availability": "on_request",
       "published": true,
       "promo_label": "",
@@ -1882,7 +1904,9 @@
       "category_id": "cat-decoracion",
       "price": 21900,
       "previous_price": null,
-      "images": [],
+      "images": [
+        "/images/productos/velador-led-recargable.webp"
+      ],
       "availability": "on_request",
       "published": true,
       "promo_label": "",
@@ -2014,7 +2038,9 @@
       "category_id": "cat-iluminacion",
       "price": 15000,
       "previous_price": null,
-      "images": [],
+      "images": [
+        "/images/productos/lampara-led-emergencia-10w.webp"
+      ],
       "availability": "on_request",
       "published": true,
       "promo_label": "",
