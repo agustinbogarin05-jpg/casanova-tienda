@@ -10,7 +10,7 @@ interface PriceBlockProps {
   className?: string;
 }
 
-export function PriceBlock({ product, settings, size = "sm", showCash = false, className }: PriceBlockProps) {
+export function PriceBlock({ product, settings, size = "sm", showCash = true, className }: PriceBlockProps) {
   const discount = discountPercent(product);
   const inst = installmentInfo(product, settings);
   const cash = showCash ? cashPrice(product, settings) : null;
@@ -44,7 +44,7 @@ export function PriceBlock({ product, settings, size = "sm", showCash = false, c
       )}
       {cash != null && (
         <p data-testid="product-cash-price" className="text-base text-ink">
-          <span className="font-bold text-brand tabular-nums">{formatPrice(cash)}</span> pagando en efectivo (
+          <span className="font-bold text-brand tabular-nums">{formatPrice(cash)}</span> pagando en efectivo o transferencia (
           {settings.cash_discount_percent}% off)
         </p>
       )}
