@@ -28,7 +28,7 @@ export function ProductMedia({ product, category, imageIndex = 0, size = "sm", e
           decoding="async"
           draggable={false}
           onError={() => setFailed(src)}
-          className="absolute inset-0 h-full w-full object-contain p-[6%] transition-transform duration-500 ease-out group-hover:scale-[1.03]"
+          className="absolute inset-0 h-full w-full object-cover p-0 transition-transform duration-500 ease-out group-hover:scale-[1.03]"
         />
       </div>
     );
