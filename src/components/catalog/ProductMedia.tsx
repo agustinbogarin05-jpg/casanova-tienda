@@ -12,8 +12,7 @@ interface ProductMediaProps {
   className?: string;
 }
 
-/** Real photo when available (object-contain keeps cards uniform whatever the ratio),
- *  otherwise a flat beige placeholder ready to be replaced with a real photo. */
+/** Real photo fills its media area with object-cover; otherwise show a flat beige placeholder. */
 export function ProductMedia({ product, category, imageIndex = 0, size = "sm", eager = false, className }: ProductMediaProps) {
   const src = product.images[imageIndex];
   const [failed, setFailed] = useState<string | null>(null);
