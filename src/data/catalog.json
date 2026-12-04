@@ -1295,7 +1295,11 @@
       "cash_discount_eligible": true,
       "is_demo": false,
       "created_at": "2026-11-19T00:00:00Z",
-      "updated_at": "2026-11-19T00:00:00Z"
+      "updated_at": "2026-11-19T00:00:00Z",
+      "category_ids": [
+        "cat-hogar-inteligente",
+        "cat-iluminacion"
+      ]
     },
     {
       "id": "foco-inteligente-rgb-10w",
@@ -1383,7 +1387,11 @@
       "cash_discount_eligible": true,
       "is_demo": false,
       "created_at": "2026-11-19T00:00:00Z",
-      "updated_at": "2026-11-19T00:00:00Z"
+      "updated_at": "2026-11-19T00:00:00Z",
+      "category_ids": [
+        "cat-hogar-inteligente",
+        "cat-iluminacion"
+      ]
     },
     {
       "id": "barra-led-con-sensor-50cm",
@@ -2197,196 +2205,6 @@
       "best_seller": true,
       "best_seller_rank": 6,
       "order": 30,
-      "units_sold": null,
-      "installments_eligible": true,
-      "cash_discount_eligible": true,
-      "is_demo": false,
-      "created_at": "2026-11-19T00:00:00Z",
-      "updated_at": "2026-11-19T00:00:00Z"
-    },
-    {
-      "id": "foco-inteligente-rgb-15w-iluminacion",
-      "name": "Foco inteligente RGB — 15 W",
-      "short_description": "Elegí colores y controlá la iluminación desde tu celular.",
-      "description": "Personalizá la iluminación de tus ambientes con diferentes colores y opciones de luz. Controlalo desde el celular y creá ambientes para distintos momentos del día.",
-      "category_id": "cat-iluminacion",
-      "price": 27600,
-      "previous_price": null,
-      "images": [],
-      "availability": "on_request",
-      "published": true,
-      "promo_label": "",
-      "specs": [
-        {
-          "label": "Potencia",
-          "value": "15 W"
-        },
-        {
-          "label": "Flujo luminoso",
-          "value": "1500 lúmenes"
-        },
-        {
-          "label": "Tensión",
-          "value": "220 V"
-        },
-        {
-          "label": "Frecuencia",
-          "value": "50 Hz"
-        },
-        {
-          "label": "Conectividad",
-          "value": "Wi-Fi"
-        },
-        {
-          "label": "Colores",
-          "value": "RGB"
-        },
-        {
-          "label": "Temperatura de color",
-          "value": "Cálida 3000 K y fría 6000 K"
-        },
-        {
-          "label": "Regulación",
-          "value": "Intensidad regulable"
-        },
-        {
-          "label": "Zócalo",
-          "value": "E27"
-        },
-        {
-          "label": "Ángulo de apertura",
-          "value": "270°"
-        },
-        {
-          "label": "Índice de reproducción cromática",
-          "value": "CRI >80"
-        },
-        {
-          "label": "Vida útil",
-          "value": "25.000 horas"
-        },
-        {
-          "label": "Protección",
-          "value": "IP20"
-        },
-        {
-          "label": "Dimensiones",
-          "value": "65 × 112 mm"
-        },
-        {
-          "label": "Eficiencia energética indicada",
-          "value": "A+"
-        },
-        {
-          "label": "Asistentes de voz",
-          "value": "Alexa y Google Assistant"
-        },
-        {
-          "label": "Modelo",
-          "value": "IM0503020"
-        }
-      ],
-      "includes": [],
-      "warranty": "",
-      "tags": [
-        "foco",
-        "inteligente",
-        "rgb",
-        "wifi",
-        "iluminacion"
-      ],
-      "related_ids": [],
-      "best_seller": false,
-      "best_seller_rank": 0,
-      "order": 31,
-      "units_sold": null,
-      "installments_eligible": true,
-      "cash_discount_eligible": true,
-      "is_demo": false,
-      "created_at": "2026-11-19T00:00:00Z",
-      "updated_at": "2026-11-19T00:00:00Z"
-    },
-    {
-      "id": "foco-inteligente-rgb-10w-iluminacion",
-      "name": "Foco inteligente RGB — 10 W",
-      "short_description": "Dale color a tus espacios y manejá la luz desde el celular.",
-      "description": "Cambiá el ambiente de una habitación con diferentes colores y opciones de iluminación. Controlá el foco desde el celular y adaptá la luz a cada momento.",
-      "category_id": "cat-iluminacion",
-      "price": 25000,
-      "previous_price": null,
-      "images": [
-        "/images/productos/foco-smart.webp"
-      ],
-      "availability": "on_request",
-      "published": true,
-      "promo_label": "",
-      "specs": [
-        {
-          "label": "Potencia",
-          "value": "10 W"
-        },
-        {
-          "label": "Flujo luminoso",
-          "value": "810 lúmenes"
-        },
-        {
-          "label": "Tensión",
-          "value": "220 V"
-        },
-        {
-          "label": "Tecnología",
-          "value": "LED RGB"
-        },
-        {
-          "label": "Conectividad",
-          "value": "Wi-Fi y Bluetooth"
-        },
-        {
-          "label": "Zócalo",
-          "value": "E27"
-        },
-        {
-          "label": "Regulación",
-          "value": "Intensidad regulable"
-        },
-        {
-          "label": "Vida útil",
-          "value": "25.000 horas"
-        },
-        {
-          "label": "Aplicación compatible",
-          "value": "Smart Life"
-        },
-        {
-          "label": "Compatibilidad",
-          "value": "Android e iOS"
-        },
-        {
-          "label": "Asistentes de voz",
-          "value": "Alexa y Google Assistant"
-        },
-        {
-          "label": "Uso",
-          "value": "Interior"
-        },
-        {
-          "label": "Formato",
-          "value": "Bulbo A19"
-        }
-      ],
-      "includes": [],
-      "warranty": "",
-      "tags": [
-        "foco",
-        "inteligente",
-        "rgb",
-        "wifi",
-        "iluminacion"
-      ],
-      "related_ids": [],
-      "best_seller": false,
-      "best_seller_rank": 0,
-      "order": 32,
       "units_sold": null,
       "installments_eligible": true,
       "cash_discount_eligible": true,
