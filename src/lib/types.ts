@@ -12,6 +12,7 @@ export interface ProductInput {
   short_description: string;
   description: string;
   category_id: string;
+  category_ids?: string[];
   price: number | null;
   previous_price: number | null;
   images: string[];
