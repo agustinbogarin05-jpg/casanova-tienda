@@ -64,7 +64,7 @@ export function CatalogExplorer({
   );
 
   const results = useMemo(() => {
-    const list = activeCategory ? baseFiltered.filter((p) => p.category_id === activeCategory.id) : baseFiltered;
+    const list = activeCategory ? baseFiltered.filter((p) => (p.category_ids ?? [p.category_id]).includes(activeCategory.id)) : baseFiltered;
     const priced = (p: Product, fallback: number) => p.price ?? fallback;
     switch (sort) {
       case "price_asc":
@@ -80,7 +80,11 @@ export function CatalogExplorer({
 
   const counts = useMemo(() => {
     const m = new Map<string, number>();
-    for (const p of baseFiltered) m.set(p.category_id, (m.get(p.category_id) ?? 0) + 1);
+    for (const p of baseFiltered) {
+      for (const categoryId of p.category_ids ?? [p.category_id]) {
+        m.set(categoryId, (m.get(categoryId) ?? 0) + 1);
+      }
+    }
     return m;
   }, [baseFiltered]);
 
