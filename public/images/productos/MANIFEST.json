@@ -1,0 +1,16 @@
+{
+  "products": [
+    "barra-led-50-cm",
+    "control-universal-infrarrojo",
+    "enchufe-inteligente-10a",
+    "humidificador",
+    "minipimer",
+    "proyector-led-30w",
+    "reflector-solar",
+    "tacho-automatico-sensor"
+  ],
+  "excluded": [
+    "interruptor-akai.webp"
+  ],
+  "note": "El interruptor Akai queda pausado y no se incluye."
+}
