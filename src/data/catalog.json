@@ -8,7 +8,9 @@
       "category_id": "cat-hogar-inteligente",
       "price": 34400,
       "previous_price": null,
-      "images": [],
+      "images": [
+        "/images/productos/control-universal-infrarrojo.webp"
+      ],
       "availability": "on_request",
       "published": true,
       "promo_label": "",
@@ -102,7 +104,9 @@
       "category_id": "cat-gadgets",
       "price": 68500,
       "previous_price": null,
-      "images": [],
+      "images": [
+        "/images/productos/minipimer.webp"
+      ],
       "availability": "on_request",
       "published": true,
       "promo_label": "",
@@ -885,7 +889,9 @@
       "category_id": "cat-hogar-inteligente",
       "price": 34200,
       "previous_price": null,
-      "images": [],
+      "images": [
+        "/images/productos/enchufe-inteligente-10a.webp"
+      ],
       "availability": "on_request",
       "published": true,
       "promo_label": "",
@@ -1035,7 +1041,9 @@
       "category_id": "cat-gadgets",
       "price": 51800,
       "previous_price": null,
-      "images": [],
+      "images": [
+        "/images/productos/tacho-automatico-sensor.webp"
+      ],
       "availability": "on_request",
       "published": true,
       "promo_label": "",
@@ -1401,7 +1409,9 @@
       "category_id": "cat-iluminacion",
       "price": 28800,
       "previous_price": null,
-      "images": [],
+      "images": [
+        "/images/productos/barra-led-50-cm.webp"
+      ],
       "availability": "on_request",
       "published": true,
       "promo_label": "",
@@ -1789,7 +1799,9 @@
       "category_id": "cat-iluminacion",
       "price": 10400,
       "previous_price": null,
-      "images": [],
+      "images": [
+        "/images/productos/reflector-solar.webp"
+      ],
       "availability": "on_request",
       "published": true,
       "promo_label": "",
@@ -2125,7 +2137,9 @@
       "category_id": "cat-iluminacion",
       "price": 10400,
       "previous_price": null,
-      "images": [],
+      "images": [
+        "/images/productos/proyector-led-30w.webp"
+      ],
       "availability": "on_request",
       "published": true,
       "promo_label": "",
@@ -2187,7 +2201,9 @@
       "category_id": "cat-decoracion",
       "price": 27900,
       "previous_price": null,
-      "images": [],
+      "images": [
+        "/images/productos/humidificador.webp"
+      ],
       "availability": "on_request",
       "published": true,
       "promo_label": "",
