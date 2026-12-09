@@ -41,7 +41,7 @@ export function PriceBlock({ product, settings, size = "sm", showCash = true, cl
       {cash != null && (
         <p data-testid="product-cash-price" className={cn("flex flex-wrap items-baseline gap-x-1.5", size === "sm" ? "text-xs sm:text-sm text-ink" : "text-sm text-ink")}>
           <span>o</span>
-          <span className={cn("font-extrabold tracking-tight text-brand tabular-nums", size === "sm" ? "text-lg sm:text-xl" : "text-2xl sm:text-3xl")}>
+          <span className={cn("font-extrabold tracking-tight text-brand tabular-nums", size === "sm" ? "text-xl sm:text-2xl" : "text-2xl sm:text-3xl")}>
             {formatPrice(cash)}
           </span>
           <span>pagando en efectivo o transferencia</span>
