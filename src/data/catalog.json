@@ -190,7 +190,7 @@
       "previous_price": null,
       "images": [],
       "availability": "on_request",
-      "published": true,
+      "published": false,
       "promo_label": "",
       "specs": [
         {
