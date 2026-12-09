@@ -17,8 +17,8 @@ const FLUJO = [
 const BENEFICIOS = [
   { icon: Zap, title: "Evitá gastar electricidad innecesariamente.", text: "Controlá equipos desde el celular, programá horarios y consultá el consumo de los dispositivos que permiten medirlo." },
   { icon: Smartphone, title: "Controlá tus dispositivos desde el celular o por voz.", text: "Encendé y apagá luces, televisores, aire acondicionado y otros equipos compatibles con un toque o comandos de voz." },
-  { icon: Lightbulb, title: "Luces que se encienden y se apagan solas.", text: "Olvidate de preocuparte por dejar luces prendidas. Se encienden cuando detectan movimiento y se apagan solas después de 5, 10 minutos o el tiempo que prefieras sin detectar movimiento. ¡Vos elegís cuánto tiempo querés que permanezcan encendidas!" },
-  { icon: House, title: "Controlá tu casa aunque no estés.", text: "Supervisá y controlá dispositivos desde cualquier lugar, incluso trabajando o de vacaciones." },
+  { icon: Lightbulb, title: "Luces que se encienden y se apagan solas.", text: "Podemos configurar que las luces se enciendan al detectar movimiento y se apaguen después del tiempo que definamos, según el dispositivo y la automatización." },
+  { icon: House, title: "Controlá tu casa aunque no estés.", text: "Supervisá y controlá dispositivos compatibles desde cualquier lugar, siempre que estén conectados a internet y correctamente configurados." },
   { icon: Sparkles, title: "Adaptá tu casa a cada momento.", text: "Creá escenas de iluminación para descansar, trabajar, mirar películas o recibir visitas." },
   { icon: Clock, title: "Ahorrá tiempo en tareas cotidianas.", text: "Programá encendidos y apagados, agrupá dispositivos y creá rutinas." },
 ];
@@ -30,9 +30,9 @@ const ESPACIOS = [
 ];
 const CATEGORIAS = [
   { title: "Iluminación", foto: "auto-iluminacion.jpg", text: "Encendido, apagado, horarios programados y automatizaciones para tus luces. También podés controlar colores e intensidad incorporando lámparas compatibles." },
-  { title: "Televisores", foto: "auto-televisores.jpg", text: "Encendé, apagá y controlá tu televisor desde el celular o mediante comandos de voz." },
-  { title: "Aire acondicionado", foto: "auto-aire.jpg", text: "Controlá el encendido, apagado y la temperatura desde tu celular, incluso cuando no estés en casa." },
-  { title: "Enchufes y electrodomésticos", foto: "auto-enchufes.jpg", text: "Encendé y apagá equipos conectados a enchufes inteligentes y programá sus horarios de funcionamiento." },
+  { title: "Televisores", foto: "auto-televisores.jpg", text: "Encendé, apagá y controlá televisores compatibles desde el celular o con comandos de voz, usando un controlador infrarrojo cuando el equipo lo requiera." },
+  { title: "Aire acondicionado", foto: "auto-aire.jpg", text: "Controlá funciones de aires acondicionados compatibles desde tu celular, incluso cuando no estés en casa y el equipo tenga conexión." },
+  { title: "Enchufes y electrodomésticos", foto: "auto-enchufes.jpg", text: "Encendé y apagá equipos conectados a enchufes inteligentes y programá horarios, siempre que el aparato se active al recibir corriente. El enchufe no presiona los botones del equipo." },
   { title: "Sensores de movimiento", foto: "auto-sensores.jpg", text: "Activá luces y otras automatizaciones cuando se detecta movimiento." },
 ];
 const PASOS = [
@@ -43,14 +43,14 @@ const PASOS = [
   { n: 5, title: "Seguimos acompañándote", foto: "paso-5-acompanamiento.jpg", text: ["Después de la instalación, seguimos disponibles para ayudarte. Podés contactarnos por WhatsApp si tenés dudas, necesitás asistencia o surge algún inconveniente. También contamos con garantía de 6 meses sobre los dispositivos y la instalación."] },
 ];
 const REFORMAS = [
-  { title: "Convertí tus teclas en inteligentes", foto: "reforma-1-tecla-detras.jpg", text: "Incorporamos un pequeño dispositivo detrás de tus teclas actuales para poder controlar las luces desde el celular." },
+  { title: "Convertí tus teclas en inteligentes", foto: "reforma-1-tecla-detras.jpg", text: "Incorporamos un pequeño dispositivo detrás de tus teclas actuales para controlar las luces desde el celular. La posibilidad depende del modelo y de la instalación eléctrica; algunos módulos necesitan cable neutro y espacio disponible detrás de la tecla." },
   { title: "Reemplazá tus teclas tradicionales", foto: "reforma-2-tecla-reemplazo.jpg", text: "También podés incorporar teclas inteligentes que reemplazan las convencionales y suman nuevas formas de controlar la iluminación." },
   { title: "Elegí la opción más práctica", foto: "reforma-3-enchufe.jpg", text: "Algunos dispositivos, como los enchufes inteligentes, simplemente se conectan a un tomacorriente existente. También contamos con tomacorrientes inteligentes que reemplazan los convencionales." },
 ];
 const FAQ = [
   ["¿Cuánto cuesta automatizar una casa?", "Depende de qué quieras automatizar, cuántos dispositivos necesites y las características de tu espacio. Cada presupuesto se prepara según las necesidades de cada cliente."],
   ["¿Tengo que hacer reformas o romper paredes?", "No necesariamente. La mayoría de las instalaciones se realizan sin grandes modificaciones en el espacio. En algunos casos puede ser necesario realizar pequeñas intervenciones en la instalación eléctrica, como adaptar o reemplazar un interruptor de luz, trabajos habituales dentro de una instalación eléctrica convencional."],
-  ["¿Puedo controlar todo desde mi celular?", "¡Sí! Vas a poder controlar tus dispositivos desde el celular y también mediante comandos de voz. Además, podemos incorporar un asistente inteligente, similar a Alexa, al que simplemente le hablás para encender las luces, controlar el aire acondicionado y manejar otros dispositivos de tu hogar."],
+  ["¿Puedo controlar todo desde mi celular?", "Vas a poder controlar desde el celular los dispositivos compatibles que incorporemos en tu proyecto. También podemos evaluar alternativas para sumar comandos de voz y un asistente inteligente, según los equipos y las funciones compatibles."],
   ["¿Funciona con iPhone y Android?", "Sí. Trabajamos con alternativas compatibles con ambos sistemas, buscando que puedas controlar tus dispositivos independientemente del teléfono que utilices."],
   ["¿Necesito tener Alexa o Google Home?", "No. No necesitás tener previamente un dispositivo como Alexa o Google Home. En Casanova podemos ofrecerte alternativas para incorporar el control por voz a tu hogar."],
   ["¿Puedo automatizar solamente una habitación?", "¡Por supuesto! Podés empezar por una habitación, un departamento o un ambiente específico y ampliar la automatización cuando quieras."],
@@ -218,7 +218,7 @@ export default function Automatizacion() {
           <div className="max-w-3xl space-y-3">
             <h2 id="reformas-title" className={h2}>Incorporá tecnología sin grandes reformas</h2>
             <p className={body}>No necesitás cambiar toda tu instalación ni hacer grandes modificaciones para empezar a disfrutar de un espacio inteligente. Trabajamos con dispositivos que se adaptan a lo que ya tenés, aprovechando las instalaciones existentes siempre que sea posible.</p>
-            <p className="text-sm text-ink">Cada instalación se evalúa según las características del espacio y los dispositivos elegidos.</p>
+            <p className="text-sm text-ink">Según el dispositivo, puede ser necesario contar con cable neutro, espacio disponible en la caja o realizar una adaptación eléctrica. Revisamos estas condiciones antes de definir el trabajo.</p>
           </div>
           <ul className="mt-8 grid gap-4 sm:grid-cols-3 sm:gap-6">
             {REFORMAS.map(({ title, foto, text }) => (
