@@ -23,7 +23,7 @@ export function matchesQuery(product: Product, category: Category | undefined, q
   const tokens = normalize(query).split(/\s+/).filter(Boolean);
   if (tokens.length === 0) return true;
   const haystack = normalize(
-    [product.name, product.short_description, category?.name ?? "", product.promo_label, ...product.tags].join(" "),
+    [product.name, product.short_description, product.description, category?.name ?? "", product.promo_label, ...product.tags, ...product.specs.flatMap((spec) => [spec.label, spec.value])].join(" "),
   );
   return tokens.every((t) => haystack.includes(t));
 }
