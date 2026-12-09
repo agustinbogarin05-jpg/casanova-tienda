@@ -42,12 +42,6 @@ export function SectionHeading({
 
 export function PromoStrip({ settings }: { settings: Settings }) {
   const items = [
-    settings.installments_enabled && {
-      key: "cuotas",
-      icon: CreditCard,
-      title: `${settings.installments_count} cuotas sin interés`,
-      text: settings.installments_conditions,
-    },
     settings.cash_discount_enabled &&
       settings.cash_discount_percent > 0 && {
         key: "efectivo",
@@ -55,6 +49,12 @@ export function PromoStrip({ settings }: { settings: Settings }) {
         title: `${settings.cash_discount_percent}% off en efectivo o transferencia`,
         text: settings.cash_discount_conditions,
       },
+    settings.installments_enabled && {
+      key: "cuotas",
+      icon: CreditCard,
+      title: `${settings.installments_count} cuotas sin interés`,
+      text: settings.installments_conditions,
+    },
     settings.whatsapp_promo_enabled && {
       key: "whatsapp",
       icon: MessageCircle,
