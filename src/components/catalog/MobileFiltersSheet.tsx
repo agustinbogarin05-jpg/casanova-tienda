@@ -19,6 +19,8 @@ interface MobileFiltersSheetProps {
   counts: Map<string, number>;
   totalCount: number;
   activeCategoryId: string | null;
+  showAvailableFilter: boolean;
+  showPromoFilter: boolean;
   onCategory: (slug: string | null) => void;
   sort: SortKey;
   setSort: (s: SortKey) => void;
@@ -52,7 +54,7 @@ function Group({ title, children }: { title: string; children: React.ReactNode }
 /** Phone/tablet filters: a bottom sheet with large thumb-friendly buttons. */
 export function MobileFiltersSheet(props: MobileFiltersSheetProps) {
   const [open, setOpen] = useState(false);
-  const { categories, counts, activeCategoryId, sort, onlyAvailable, onlyPromo } = props;
+  const { categories, counts, activeCategoryId, sort, onlyAvailable, onlyPromo, showAvailableFilter, showPromoFilter } = props;
 
   return (
     <Sheet open={open} onOpenChange={setOpen}>
@@ -129,45 +131,49 @@ export function MobileFiltersSheet(props: MobileFiltersSheetProps) {
             </div>
           </Group>
 
-          <Group title="Disponibilidad y promociones">
-            <div className="grid gap-2.5">
-              {(
-                [
-                  ["available", "Solo productos disponibles", onlyAvailable, props.setOnlyAvailable],
-                  ["promo", "Solo con promoción o descuento", onlyPromo, props.setOnlyPromo],
-                ] as const
-              ).map(([key, label, value, set]) => (
-                <button
-                  key={key}
-                  type="button"
-                  aria-pressed={value}
-                  onClick={() => set(!value)}
-                  data-testid={`mobile-filter-${key}-toggle`}
-                  className={cn(bigBtn, "justify-between", value ? "border-teal bg-beige text-brand" : off)}
-                >
-                  {label}
-                  <span
-                    className={cn(
-                      "flex size-6 items-center justify-center rounded-md border-2",
-                      value ? "border-teal bg-teal text-cream" : "border-beige",
-                    )}
-                    aria-hidden="true"
+          {(showAvailableFilter || showPromoFilter) && (
+            <Group title="Disponibilidad y promociones">
+              <div className="grid gap-2.5">
+                {showAvailableFilter && (
+                  <button
+                    type="button"
+                    aria-pressed={onlyAvailable}
+                    onClick={() => props.setOnlyAvailable(!onlyAvailable)}
+                    data-testid="mobile-filter-available-toggle"
+                    className={cn(bigBtn, "justify-between", onlyAvailable ? "border-teal bg-beige text-brand" : off)}
                   >
-                    {value && <Check className="size-4" />}
-                  </span>
-                </button>
-              ))}
-            </div>
-          </Group>
+                    Solo productos disponibles
+                    <span className={cn("flex size-6 items-center justify-center rounded-md border-2", onlyAvailable ? "border-teal bg-teal text-cream" : "border-beige")} aria-hidden="true">
+                      {onlyAvailable && <Check className="size-4" />}
+                    </span>
+                  </button>
+                )}
+                {showPromoFilter && (
+                  <button
+                    type="button"
+                    aria-pressed={onlyPromo}
+                    onClick={() => props.setOnlyPromo(!onlyPromo)}
+                    data-testid="mobile-filter-promo-toggle"
+                    className={cn(bigBtn, "justify-between", onlyPromo ? "border-teal bg-beige text-brand" : off)}
+                  >
+                    Solo con promoción o descuento
+                    <span className={cn("flex size-6 items-center justify-center rounded-md border-2", onlyPromo ? "border-teal bg-teal text-cream" : "border-beige")} aria-hidden="true">
+                      {onlyPromo && <Check className="size-4" />}
+                    </span>
+                  </button>
+                )}
+              </div>
+            </Group>
+          )}
 
-          <Group title="Precio (ARS)">
+          <Group title="Precio de lista (ARS)">
             <div className="flex items-center gap-3">
               <Input
                 type="number"
                 inputMode="numeric"
                 min={0}
                 placeholder="Desde"
-                aria-label="Precio mínimo"
+                aria-label="Precio mínimo de lista"
                 value={props.minPrice}
                 onChange={(e) => props.setMinPrice(e.target.value)}
                 data-testid="mobile-filter-price-min-input"
@@ -179,7 +185,7 @@ export function MobileFiltersSheet(props: MobileFiltersSheetProps) {
                 inputMode="numeric"
                 min={0}
                 placeholder="Hasta"
-                aria-label="Precio máximo"
+                aria-label="Precio máximo de lista"
                 value={props.maxPrice}
                 onChange={(e) => props.setMaxPrice(e.target.value)}
                 data-testid="mobile-filter-price-max-input"
