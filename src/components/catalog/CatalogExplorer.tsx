@@ -44,6 +44,8 @@ export function CatalogExplorer({
   const [minPrice, setMinPrice] = useState("");
   const [maxPrice, setMaxPrice] = useState("");
   const [sort, setSort] = useState<SortKey>("order");
+  const showAvailableFilter = products.some(isAvailable);
+  const showPromoFilter = products.some(hasPromo);
 
   const activeCategory = categories.find((c) => c.slug === cat);
   const min = minPrice === "" ? null : Number(minPrice);
@@ -104,8 +106,8 @@ export function CatalogExplorer({
   const chips: { key: string; label: string; clear: () => void }[] = [];
   if (q) chips.push({ key: "q", label: `“${q}”`, clear: () => update({ q: null }) });
   if (activeCategory) chips.push({ key: "cat", label: activeCategory.name, clear: () => update({ cat: null }) });
-  if (onlyAvailable) chips.push({ key: "available", label: "Solo disponibles", clear: () => setOnlyAvailable(false) });
-  if (onlyPromo) chips.push({ key: "promo", label: "Con promoción", clear: () => setOnlyPromo(false) });
+  if (showAvailableFilter && onlyAvailable) chips.push({ key: "available", label: "Solo disponibles", clear: () => setOnlyAvailable(false) });
+  if (showPromoFilter && onlyPromo) chips.push({ key: "promo", label: "Con promoción", clear: () => setOnlyPromo(false) });
   if (priceActive)
     chips.push({
       key: "price",
@@ -128,7 +130,7 @@ export function CatalogExplorer({
           id="catalogo-title"
           eyebrow="Catálogo completo"
           title="Todos nuestros productos"
-          description="Buscá, filtrá por categoría y encontrá la solución ideal para tu casa."
+          description="Buscá por categoría o característica y encontrá productos para hacer tu espacio más cómodo e inteligente."
         />
       </div>
 
@@ -196,6 +198,8 @@ export function CatalogExplorer({
           counts={counts}
           totalCount={baseFiltered.length}
           activeCategoryId={activeCategory?.id ?? null}
+          showAvailableFilter={showAvailableFilter}
+          showPromoFilter={showPromoFilter}
           onCategory={(slug) => update({ cat: slug })}
           sort={sort}
           setSort={setSort}
@@ -226,34 +230,32 @@ export function CatalogExplorer({
               )}
             </PopoverTrigger>
             <PopoverContent align="end" sideOffset={8} className="w-80 space-y-5 p-5" data-testid="catalog-filters-panel">
+              {(showAvailableFilter || showPromoFilter) && (
+                <div className="space-y-3">
+                  <p className="text-xs font-semibold uppercase tracking-[0.14em] text-ink">Disponibilidad y promociones</p>
+                  {showAvailableFilter && (
+                    <Label className="flex min-h-9 cursor-pointer items-center gap-3 text-sm font-medium text-ink">
+                      <Checkbox checked={onlyAvailable} onCheckedChange={(v) => setOnlyAvailable(Boolean(v))} data-testid="filter-only-available-checkbox" />
+                      Solo productos disponibles
+                    </Label>
+                  )}
+                  {showPromoFilter && (
+                    <Label className="flex min-h-9 cursor-pointer items-center gap-3 text-sm font-medium text-ink">
+                      <Checkbox checked={onlyPromo} onCheckedChange={(v) => setOnlyPromo(Boolean(v))} data-testid="filter-only-promo-checkbox" />
+                      Solo con promoción o descuento
+                    </Label>
+                  )}
+                </div>
+              )}
               <div className="space-y-3">
-                <p className="text-xs font-semibold uppercase tracking-[0.14em] text-ink">Disponibilidad y promos</p>
-                <Label className="flex min-h-9 cursor-pointer items-center gap-3 text-sm font-medium text-ink">
-                  <Checkbox
-                    checked={onlyAvailable}
-                    onCheckedChange={(v) => setOnlyAvailable(Boolean(v))}
-                    data-testid="filter-only-available-checkbox"
-                  />
-                  Solo productos disponibles
-                </Label>
-                <Label className="flex min-h-9 cursor-pointer items-center gap-3 text-sm font-medium text-ink">
-                  <Checkbox
-                    checked={onlyPromo}
-                    onCheckedChange={(v) => setOnlyPromo(Boolean(v))}
-                    data-testid="filter-only-promo-checkbox"
-                  />
-                  Solo con promoción o descuento
-                </Label>
-              </div>
-              <div className="space-y-3">
-                <p className="text-xs font-semibold uppercase tracking-[0.14em] text-ink">Precio (ARS)</p>
+                <p className="text-xs font-semibold uppercase tracking-[0.14em] text-ink">Precio de lista (ARS)</p>
                 <div className="flex items-center gap-2">
                   <Input
                     type="number"
                     inputMode="numeric"
                     min={0}
                     placeholder="Desde"
-                    aria-label="Precio mínimo"
+                    aria-label="Precio mínimo de lista"
                     value={minPrice}
                     onChange={(e) => setMinPrice(e.target.value)}
                     data-testid="filter-price-min-input"
@@ -265,7 +267,7 @@ export function CatalogExplorer({
                     inputMode="numeric"
                     min={0}
                     placeholder="Hasta"
-                    aria-label="Precio máximo"
+                    aria-label="Precio máximo de lista"
                     value={maxPrice}
                     onChange={(e) => setMaxPrice(e.target.value)}
                     data-testid="filter-price-max-input"
