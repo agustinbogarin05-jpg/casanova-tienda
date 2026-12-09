@@ -16,7 +16,7 @@ export function PriceBlock({ product, settings, size = "sm", showCash = true, cl
   const cash = showCash ? cashPrice(product, settings) : null;
 
   return (
-    <div className={cn("space-y-1", className)} data-testid={`price-block-${product.id}`}>
+    <div className={cn("space-y-1.5", className)} data-testid={`price-block-${product.id}`}>
       <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-1">
         {product.price == null ? (
           <span className="text-lg font-bold text-brand">Consultar precio</span>
@@ -37,16 +37,27 @@ export function PriceBlock({ product, settings, size = "sm", showCash = true, cl
           </>
         )}
       </div>
-      {inst && (
-        <p data-testid="product-installments" className={cn("font-semibold text-ink", size === "sm" ? "text-xs sm:text-sm" : "text-base")}>
-          {inst.count} cuotas sin interés de {formatInstallment(inst.amount)}
+
+      {cash != null && (
+        <p data-testid="product-cash-price" className={cn("flex flex-wrap items-baseline gap-x-1.5", size === "sm" ? "text-xs sm:text-sm text-ink" : "text-sm text-ink")}>
+          <span>o</span>
+          <span className={cn("font-extrabold tracking-tight text-brand tabular-nums", size === "sm" ? "text-lg sm:text-xl" : "text-2xl sm:text-3xl")}>
+            {formatPrice(cash)}
+          </span>
+          <span>pagando en efectivo o transferencia</span>
+          <span className="font-semibold text-teal">({settings.cash_discount_percent}% off)</span>
         </p>
       )}
-      {cash != null && (
-        <p data-testid="product-cash-price" className="text-base text-ink">
-          <span className="font-bold text-brand tabular-nums">{formatPrice(cash)}</span> pagando en efectivo o transferencia (
-          {settings.cash_discount_percent}% off)
-        </p>
+
+      {inst && (
+        <div className="space-y-0.5">
+          <p data-testid="product-installments" className={cn("font-semibold text-ink", size === "sm" ? "text-xs sm:text-sm" : "text-base")}>
+            {inst.count} cuotas sin interés de {formatInstallment(inst.amount)}
+          </p>
+          {size === "lg" && settings.installments_conditions && (
+            <p className="text-xs leading-relaxed text-ink">{settings.installments_conditions}</p>
+          )}
+        </div>
       )}
     </div>
   );
