@@ -1,16 +1,14 @@
 import { useEffect, useMemo } from "react";
 import { Link, useLocation, useNavigate, useParams } from "react-router-dom";
-import { ArrowLeft, Banknote, Check, ChevronRight, CreditCard, Link2, ShieldCheck } from "lucide-react";
+import { ArrowLeft, ChevronRight, Link2, ShieldCheck } from "lucide-react";
 import { toast } from "sonner";
-import { cashPrice, categoryMap, getRelated, shareProductUrl, installmentInfo, formatInstallment, formatPrice, useCatalog } from "@/lib/catalog";
+import { cashPrice, categoryMap, getRelated, shareProductUrl, formatPrice, useCatalog } from "@/lib/catalog";
 import { ProductGallery } from "@/components/catalog/ProductGallery";
 import { AvailabilityTag, PriceBlock } from "@/components/catalog/PriceBlock";
 import { WhatsAppButton } from "@/components/catalog/WhatsAppButton";
 import { ProductCard } from "@/components/catalog/ProductCard";
 import { SectionHeading } from "@/components/catalog/HomeSections";
 import { FavoriteButton } from "@/components/catalog/Favorites";
-
-const PENDING = <span className="text-ink">A confirmar</span>;
 
 export default function ProductDetail() {
   const { id } = useParams();
@@ -109,7 +107,6 @@ export default function ProductDetail() {
       toast.message("Copiá este enlace:", { description: productUrl });
     }
   };
-  const inst = installmentInfo(product, settings);
   const cash = cashPrice(product, settings);
 
   return (
@@ -149,41 +146,21 @@ export default function ProductDetail() {
             </p>
           </section>
 
-          <section aria-labelledby="specs-title" className="space-y-4" data-testid="product-specs">
-            <h2 id="specs-title" className="text-[30px] font-bold leading-tight text-brand">
-              Características técnicas
-            </h2>
-            {product.specs.length === 0 ? (
-              <p className="text-sm text-ink">Las características técnicas se publicarán una vez verificadas.</p>
-            ) : (
+          {product.specs.length > 0 && (
+            <section aria-labelledby="specs-title" className="space-y-4" data-testid="product-specs">
+              <h2 id="specs-title" className="text-[30px] font-bold leading-tight text-brand">
+                Características técnicas
+              </h2>
               <dl className="divide-y divide-beige overflow-hidden rounded-2xl border border-beige bg-cream">
                 {product.specs.map((s) => (
                   <div key={s.label} className="grid grid-cols-[minmax(0,2fr)_minmax(0,3fr)] gap-4 px-5 py-3.5">
                     <dt className="text-base font-bold text-brand">{s.label}</dt>
-                    <dd className="text-base text-ink">{s.value || PENDING}</dd>
+                    <dd className="text-base text-ink">{s.value}</dd>
                   </div>
                 ))}
               </dl>
-            )}
-          </section>
-
-          <section aria-labelledby="includes-title" className="space-y-4" data-testid="product-includes">
-            <h2 id="includes-title" className="text-[30px] font-bold leading-tight text-brand">
-              Qué incluye
-            </h2>
-            {product.includes.length === 0 ? (
-              <p className="text-sm">{PENDING}</p>
-            ) : (
-              <ul className="grid gap-2.5 sm:grid-cols-2">
-                {product.includes.map((item) => (
-                  <li key={item} className="flex items-start gap-2.5 text-base text-ink">
-                    <Check className="mt-0.5 size-4 shrink-0 text-teal" aria-hidden="true" />
-                    {item}
-                  </li>
-                ))}
-              </ul>
-            )}
-          </section>
+            </section>
+          )}
 
           {product.warranty && (
             <section
@@ -270,35 +247,7 @@ export default function ProductDetail() {
               </div>
             </div>
 
-            {(inst || cash != null) && (
-              <div className="space-y-4 rounded-2xl bg-beige p-5" data-testid="product-payment-conditions">
-                <p className="text-xs font-semibold uppercase tracking-[0.14em] text-ink">Medios de pago</p>
-                {inst && (
-                  <div className="flex gap-3">
-                    <CreditCard className="mt-0.5 size-5 shrink-0 text-brand" aria-hidden="true" />
-                    <div className="text-sm">
-                      <p className="font-bold text-brand">
-                        {inst.count} cuotas sin interés de {formatInstallment(inst.amount)}
-                      </p>
-                      <p className="text-[13px] text-ink">
-                        Total {formatPrice(product.price ?? 0)}. {settings.installments_conditions}
-                      </p>
-                    </div>
-                  </div>
-                )}
-                {cash != null && (
-                  <div className="flex gap-3">
-                    <Banknote className="mt-0.5 size-5 shrink-0 text-brand" aria-hidden="true" />
-                    <div className="text-sm">
-                      <p className="font-bold text-brand">
-                        {formatPrice(cash)} en efectivo ({settings.cash_discount_percent}% off)
-                      </p>
-                      <p className="text-[13px] text-ink">{settings.cash_discount_conditions}</p>
-                    </div>
-                  </div>
-                )}
-              </div>
-            )}
+
           </div>
         </aside>
       </div>
@@ -323,10 +272,16 @@ export default function ProductDetail() {
       <div className="fixed inset-x-0 bottom-0 z-30 border-t border-beige bg-cream/95 px-4 py-3 backdrop-blur-md lg:hidden">
         <div className="mx-auto flex max-w-7xl items-center gap-3">
           <div className="min-w-0 flex-1">
-            <p className="truncate text-xs text-ink">{product.name}</p>
-            <p className="text-lg font-bold text-brand tabular-nums">
-              {product.price != null ? formatPrice(product.price) : "Consultar precio"}
-            </p>
+            <p className="truncate text-[11px] text-ink">{product.name}</p>
+            <div className="flex flex-wrap items-baseline gap-x-2">
+              <p className="text-base font-extrabold text-brand tabular-nums">
+                {cash != null ? formatPrice(cash) : product.price != null ? formatPrice(product.price) : "Consultar precio"}
+              </p>
+              {cash != null && product.price != null && (
+                <span className="text-xs text-ink line-through">{formatPrice(product.price)}</span>
+              )}
+            </div>
+            <p className="text-[10px] font-semibold text-ink">{cash != null ? "Efectivo o transferencia" : "Precio publicado"}</p>
           </div>
           <WhatsAppButton settings={settings} productName={product.name} size="md" className="h-12" testId="product-sticky-whatsapp-button">
             Consultar
