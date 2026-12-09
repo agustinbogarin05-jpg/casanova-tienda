@@ -360,7 +360,7 @@
       "previous_price": null,
       "images": [],
       "availability": "on_request",
-      "published": true,
+      "published": false,
       "promo_label": "",
       "specs": [
         {
@@ -414,7 +414,7 @@
       "cash_discount_eligible": true,
       "is_demo": false,
       "created_at": "2026-11-19T00:00:00Z",
-      "updated_at": "2026-11-19T00:00:00Z"
+      "updated_at": "2026-12-09T02:21:48.088Z"
     },
     {
       "id": "tecla-inalambrica-1-canal",
