@@ -52,7 +52,7 @@ export function PromoStrip({ settings }: { settings: Settings }) {
       settings.cash_discount_percent > 0 && {
         key: "efectivo",
         icon: Banknote,
-        title: `${settings.cash_discount_percent}% off en efectivo`,
+        title: `${settings.cash_discount_percent}% off en efectivo o transferencia`,
         text: settings.cash_discount_conditions,
       },
     settings.whatsapp_promo_enabled && {
@@ -90,7 +90,7 @@ export function HowToBuy({ settings }: { settings: Settings | undefined }) {
     {
       icon: ShoppingBag,
       title: "Coordinamos tu compra",
-      text: "Te confirmamos disponibilidad, medio de pago y entrega. No se cobra nada desde el catálogo.",
+      text: "Te confirmamos disponibilidad, medios de pago y el costo y la modalidad de entrega según tu zona. No se cobra nada desde el catálogo.",
     },
   ];
   return (
